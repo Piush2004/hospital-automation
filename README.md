@@ -1,11 +1,11 @@
-# Hospital Automation
+# Hospital Workflow Automation | Local-First Prototype
 
-A local-first, zero-cost multi-agent hospital automation system: appointment
+A local-first multi-agent hospital workflow prototype: appointment
 booking, doctor assignment/triage, an AI voice assistant, chat support,
 medical report generation/delivery, and payment handling — coordinated by
 one orchestrator agent (LangGraph supervisor pattern).
 
-**Everything runs on your machine for free.** The only "AI brain" is a
+**Local demonstration:** the core app runs on your machine without a paid LLM API. The only "AI brain" is a
 locally-hosted [Ollama](https://ollama.com) model. No paid APIs are called
 by the running app (Payments and WhatsApp use free sandbox/prototyping modes
 — see caveats below).
